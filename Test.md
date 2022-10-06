@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/innovacion-educativa-tec-oficial/dt-quality-check-app-laravel-app/main/resources/theme/img/login/logo-ie.png?token=GHSAT0AAAAAABWKDKLY7V3JWLQY34D2MPKSYZ7AXRA)
